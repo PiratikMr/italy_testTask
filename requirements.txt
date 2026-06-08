@@ -1,0 +1,2 @@
+openpyxl>=3.1
+clickhouse-connect>=0.7
